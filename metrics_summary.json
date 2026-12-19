@@ -1,0 +1,55 @@
+{
+  "rows_cleaned": 1458,
+  "top_correlated_feature": "OverallQual",
+  "top_correlation": 0.7958,
+  "multiple_features": [
+    "OverallQual",
+    "GrLivArea",
+    "GarageCars",
+    "TotalBsmtSF",
+    "FullBath",
+    "YearBuilt"
+  ],
+  "multiple_coefficients": {
+    "OverallQual": 17742.11,
+    "GrLivArea": 69.98,
+    "GarageCars": 10366.13,
+    "TotalBsmtSF": 44.99,
+    "FullBath": -10311.63,
+    "YearBuilt": 395.56
+  },
+  "models": {
+    "simple_linear": {
+      "mae": 31130.11,
+      "mse": 1651707186.69,
+      "r2": 0.701
+    },
+    "multiple_linear": {
+      "mae": 24361.23,
+      "mse": 1013048798.48,
+      "r2": 0.8166
+    },
+    "polynomial_deg2": {
+      "mae": 28568.02,
+      "mse": 1445540148.5,
+      "r2": 0.7383
+    },
+    "polynomial_deg3": {
+      "mae": 28258.29,
+      "mse": 1404987456.07,
+      "r2": 0.7456
+    }
+  },
+  "top_10_correlations": {
+    "OverallQual": 0.7958,
+    "GrLivArea": 0.735,
+    "TotalBsmtSF": 0.6512,
+    "GarageCars": 0.641,
+    "1stFlrSF": 0.6315,
+    "GarageArea": 0.6292,
+    "FullBath": 0.5622,
+    "TotRmsAbvGrd": 0.5378,
+    "YearBuilt": 0.5236,
+    "YearRemodAdd": 0.5077
+  }
+}
